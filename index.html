@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&family=Fjalla+One&family=Lora:ital,wght@1,400..700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="navbar-section">
+        <div class="nav-container">
+            <div class="nav-main-container">
+                <div class="nav-img">
+                    <a href="#">
+                        <img src="imgs/logo.webp" alt="">
+                    </a>
+                </div>
+                <div class="phone-menu">
+                    <i class="fa-solid fa-bars"></i>
+
+                </div>
+                <div class="menu-holder">
+                    <ul class="menu-ul">
+                        <li class="menu-link"><a href="#">About Slamables</a></li>
+                        <li class="menu-link"><a href="#">How it started</a></li>
+                        <li class="menu-link"><a href="#">Map</a></li>
+                        <li class="menu-link"><a href="#">feed</a></li>
+                        <li class="menu-link"><a href="#">contact</a></li>
+                        <li class="menu-link"><a href="#">shop</a></li>
+                        <li class="menu-link nav-btn"><a href="#">Find Slamables Near You</a></li>
+                    </ul>
+                </div>
+                <div class="custom-mini-cart">
+                    <span class="cart-icon">
+                        <strong>0</strong>
+                    </span>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const hamburger = document.querySelector(".phone-menu i");
+        const menu = document.querySelector(".menu-holder");
+        const cart = document.querySelector(".custom-mini-cart");
+        const navMain = document.querySelector(".nav-main-container");
+
+        document.querySelector(".phone-menu").addEventListener("click", () => {
+            const screenWidth = window.innerWidth;
+
+            menu.classList.toggle("open");
+
+            hamburger.classList.toggle("fa-bars");
+            hamburger.classList.toggle("fa-xmark");
+
+            if (screenWidth > 767) {
+                if (menu.classList.contains("open")) {
+                    menu.querySelector(".menu-ul").appendChild(cart);
+                } else {
+                    navMain.appendChild(cart);
+                }
+            } else {
+                navMain.appendChild(cart);
+            }
+        });
+
+        const navbar = document.querySelector(".navbar-section");
+
+        window.addEventListener("scroll", function () {
+
+            if (window.scrollY > 0) {
+
+                navbar.classList.add("scrolled");
+
+            } else {
+
+                navbar.classList.remove("scrolled");
+
+            }
+
+        });
+
+
+    </script>
+
+    <div class="wrapper">
+
+        <div class="hero-section">
+            <div class="hero-container">
+                <div class="hero-main-container">
+                    <div class="hero-main">
+                        <div class="hero-content">
+                            <div class="hero-title">
+                                <h1>IT’S TIME TO DITCH THE FIZZY NEUTRAL SELTZERS</h1>
+                                <div class="hero-desktop">
+                                    <p>Finally a flavorful and functional canned drink that you can enjoy without
+                                        compromising on taste or tomorrows comfort.</p>
+                                    <a class="c-btn" href="#">Find Slamables Near You</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero-right">
+                            <div class="hero-video">
+                                <video width="320" height="240" autoplay muted loop playsinline
+                                    src="imgs/video3b.webm"></video>
+                            </div>
+                        </div>
+                        <div class="hero-desktop desktop-mbl">
+                            <p>Finally a flavorful and functional canned drink that you can enjoy without compromising
+                                on taste or tomorrows comfort.</p>
+                            <a class="c-btn" href="#">Find Slamables Near You</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="pink-section">
+            <div class="pink-container">
+                <div class="pink-main-container">
+                    <div class="pink-left desktop-pink">
+                        <img src="imgs/image01a.webp" alt="">
+                    </div>
+                    <div class="pink-right">
+                        <div class="pink-content">
+                            <h2 class="pink-title">MEET SLAMABLES <span> PINK DRINK</span></h2>
+                            <p>The ultimate party in a can! Infused with the bold twist of strawberry and banana, spiked
+                                with smooth vodka, and blended with hydrating coconut water, this low-sugar beverage is
+                                what seltzers are not. Perfect for house parties, lively festivals, or mellow hangouts,
+                                Pink Drink is the go-to for a guilt-free good time that keeps the vibes high and the
+                                regrets low.</p>
+                            <div class="pink-left mobile-pink">
+                                <img src="imgs/image01a.webp" alt="">
+                            </div>
+                            <ul class="pink-ul">
+                                <li class="pink-li1"><img src="imgs/icon01.svg" alt=""><span>Infused with real fruit
+                                        juice and coconut water.</span></li>
+                                <li class="pink-li2"><img src="imgs/icon02.svg" alt=""><span>Lightly carbonated and
+                                        guilt-free.</span></li>
+                                <li class="pink-li2"><img src="imgs/icon03.svg" alt=""><span>Perfect for any occasion—
+                                        hangouts, or solo nights.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="started-section">
+            <div class="started-container">
+                <div class="started-main-container">
+                    <div class="text-left">
+                        <div class="text-content">
+                            <h2>IT STARTED WITH A <span>PINK</span> DRINK.</h2>
+                            <div class="started-img started-img-mbl">
+                                <img src="imgs/image02_mobile.webp" alt="">
+                            </div>
+                            <p>What started as mixing batches at home for friends and kegging it for bigger bashes,
+                                quickly turned into a party staple. <span>“Pour Some Pink”</span> became the rallying
+                                cheer among familiar faces, and now we’re bringing that same energy to every can of
+                                SLAMABLES.</p>
+                            <p>SLAMABLES is all about turning up the good vibes. Our mission?  To break the ice, get the
+                                party started and keep the fun rolling all night long.</p>
+                            <p>We know that the quality of what you put in is what you get out. So we created SLAMABLES
+                                with a mix of bold flavors with functional benefits—because we believe you shouldn’t
+                                have to worry about tomorrow today.</p>
+                            <p>Here’s to celebrations, instant connections, and easy mornings.</p>
+                        </div>
+                    </div>
+                    <div class="started-right">
+                        <div class="started-img">
+                            <img src="imgs/image02.webp" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="dress-section">
+            <div class="dress-container">
+                <div class="dress-main-container">
+                    <div class="dress-top">
+                        <h2>DRESS <span>PINK</span></h2>
+                        <a class="c-btn" href="#">our store</a>
+                    </div>
+                    <div class="dress-boxes">
+
+                        <div class="dress-box">
+                            <div class="dress-mini-box">
+                                <a href="#">
+                                    <div class="dress-image">
+                                        <div class="dress-img">
+                                            <img src="imgs/48415e68-97b9-4676-80ec-e19deb66e107.webp" alt="">
+                                        </div>
+                                    </div>
+                                    <h3> Slamables Pink Drink Matching Fit</h3>
+                                    <p>$70.00</p>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="dress-box">
+                            <div class="dress-mini-box">
+                                <a href="#">
+                                    <div class="dress-image">
+                                        <div class="dress-img">
+                                            <img src="imgs/de84a55c-064c-4a5c-b1f5-9065708aecd8.webp" alt="">
+                                        </div>
+                                    </div>
+                                    <h3> Slamables Pink Drink Golf Bag</h3>
+                                    <p>$450.00</p>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="dress-box">
+                            <div class="dress-mini-box">
+                                <a href="#">
+                                    <div class="dress-image">
+                                        <div class="dress-img">
+                                            <img src="imgs/f202d34e-b137-4092-b9ea-9178515235b1.webp" alt="">
+                                        </div>
+                                    </div>
+                                    <h3> Pink Drink Corduroy Hat</h3>
+                                    <p>$30.00</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="slamables-section">
+            <div class="slamables-container">
+                <div class="slamables-main-container">
+                    <div class="slamables-top">
+                        <h2>FIND <span>SLAMABLES</span> NEAR YOU</h2>
+                    </div>
+                    <div class="slamables-boxes">
+
+                        <div class="slamables-box">
+                            <div class="slamables-mini-box">
+                                <div class="slamables-content">
+                                    <img src="imgs/EO-100x100.jpg" alt="">
+                                    <p>Employees Only</p>
+                                    <span>10266 103 St NW</span>
+                                    <span>Edmonton AB AB T5J 0Y8</span>
+                                    <span>Canada</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="slamables-box">
+                            <div class="slamables-mini-box">
+                                <div class="slamables-content">
+                                    <p>Smoke BBQ Bar</p>
+                                    <span>10266 103 St NW</span>
+                                    <span>Edmonton AB T5J 0Y8</span>
+                                    <span>Canada</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="slamables-box">
+                            <div class="slamables-mini-box">
+                                <div class="slamables-content">
+                                    <p>Devine Wines & Spirits</p>
+                                    <span>10111 104 Street NW</span>
+                                    <span>Edmonton AB T5J 1Y7</span>
+                                    <span>Canada</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slamables-bottom">
+                        <a class="c-btn" href="#">SEE ALL LOCATIONS</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="sip-section">
+            <div class="sip-container">
+                <div class="sip-main-container">
+                    <div class="sip-top">
+                        <h2>SIP AND <strong>SHARE</strong> THE <span>PINK</span></h2>
+                        <a class="c-btn sip-btn" href="#">FOLLOW US</a>
+                    </div>
+                    <div class="sip-boxes">
+                        <div class="swiper mySwiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/632550343_17935341507159907_1896282972304800660_n.jpg"
+                                                alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/631907591_17935270932159907_7250598321036328715_n.jpg"
+                                                alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/632107162_17935482741159907_5055528069446139045_n.jpg"
+                                                alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/631732315_17935516194159907_479418424952939036_n.jpg" alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/628210423_17935248456159907_7513775135266797812_n.jpg"
+                                                alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/628236172_17935133661159907_5491237762403891533_n.jpg"
+                                                alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/632370837_17935516158159907_5775388984222557007_n.jpg"
+                                                alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/619264277_17932801239159907_6883835814926156851_n.jpg"
+                                                alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/pink1.jpg" alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/pink2.jpg" alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/pink3.jpg" alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/pink4.jpg" alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/619264277_17932801239159907_6883835814926156851_n.jpg"
+                                                alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/632107162_17935482741159907_5055528069446139045_n.jpg"
+                                                alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/632370837_17935516158159907_5775388984222557007_n.jpg"
+                                                alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/pink2.jpg" alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/pink3.jpg" alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/632107162_17935482741159907_5055528069446139045_n.jpg"
+                                                alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/632550343_17935341507159907_1896282972304800660_n.jpg"
+                                                alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="sip-image">
+                                        <a href="#">
+                                            <img src="imgs/pink1.jpg" alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script>
+            var swiper = new Swiper(".mySwiper", {
+                slidesPerView: 1,
+                spaceBetween: 10,
+                slidesPerGroup: 1,
+                allowTouchMove: true,
+
+                breakpoints: {
+                    768: {
+                        slidesPerView: 4,
+                        spaceBetween: 20,
+                        slidesPerGroup: 1 // mouse drag 1 slide, dot click handled manually
+                    }
+                },
+            });
+
+            // Custom pagination
+            function updatePagination() {
+                const bulletsContainer = document.querySelector('.swiper-pagination');
+                const totalSlides = swiper.slides.length;
+                const slidesPerGroupDesktop = 4;
+                const slidesPerGroupMobile = 1;
+
+                const slidesPerGroup = window.innerWidth >= 768 ? slidesPerGroupDesktop : slidesPerGroupMobile;
+                const totalBullets = Math.ceil(totalSlides / slidesPerGroup);
+
+                bulletsContainer.innerHTML = '';
+                for (let i = 0; i < totalBullets; i++) {
+                    const bullet = document.createElement('span');
+                    bullet.classList.add('swiper-pagination-bullet');
+                    if (i === Math.floor(swiper.activeIndex / slidesPerGroup)) {
+                        bullet.classList.add('swiper-pagination-bullet-active');
+                    }
+
+                    bullet.addEventListener('click', () => {
+                        swiper.slideTo(i * slidesPerGroup);
+                    });
+
+                    bulletsContainer.appendChild(bullet);
+                }
+            }
+
+            updatePagination();
+            swiper.on('slideChange', updatePagination);
+            window.addEventListener('resize', updatePagination);
+
+        </script>
+
+
+
+    </div>
+
+
+    <footer>
+        <div class="footer-section">
+            <div class="footer-container">
+                <div class="footer-top">
+                    <h3>LET’S CONNECT</h3>
+                    <p>Ready to stock Slamables? Get in touch today!</p>
+                    <a class="footer-mail" href="#">contact@slamables.com</a>
+                    <span>Edmonton, AB</span>
+
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-left">
+                        <a href="#">
+                            <img src="imgs/logo.webp" alt="">
+                        </a>
+                    </div>
+                    <div class="footer-right">
+                        <div class="footer-links">
+                            <h4>Quick Links</h4>
+                            <div class="footer-menu">
+                                <ul class="footer-ul">
+                                    <li><a href="#">ABOUT SLAMABLES</a></li>
+                                    <li><a href="#">JOIN SLAMABLES</a></li>
+                                    <li><a href="#">MAP</a></li>
+                                    <li><a href="#">FEED</a></li>
+                                    <li><a href="#">CONTACT</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="footer-social">
+                            <h4>Follow Us On</h4>
+                            <div class="footer-media">
+                                <ul>
+                                    <li><a href="#"><img src="imgs/twitter.svg" alt="">TWITTER</a></li>
+                                    <li><a href="#"><img src="imgs/tiktok.svg" alt="">TIKTOK</a></li>
+                                    <li><a href="#"><img src="imgs/instagram.svg" alt="">INSTAGRAM</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

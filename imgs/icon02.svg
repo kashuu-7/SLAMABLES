@@ -1,0 +1,19 @@
+<svg width="70" height="70" viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="70" height="70" rx="35" fill="#F4A1C0"/>
+<rect width="70" height="70" rx="35" fill="#F4A1C0"/>
+<circle cx="38" cy="53" r="4" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 53C36 53.7403 36.4022 54.3866 37 54.7324" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="27" cy="23" r="4" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 23C25 23.7403 25.4022 24.3866 26 24.7324" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="47" cy="40" r="6" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M43 40C43 41.506 43.8323 42.8176 45.062 43.5" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="25" cy="39" r="8" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19 39C19 41.2208 20.2066 43.1599 22 44.1973" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="43" cy="23" r="8" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M37 23C37 25.2208 38.2066 27.1599 40 28.1973" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="37" cy="44" r="2" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="19" cy="27" r="2" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="28.5" cy="50.5" r="1.5" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="37.5" cy="34.5" r="1.5" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="32.5" cy="16.5" r="1.5" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

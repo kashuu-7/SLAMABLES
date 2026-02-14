@@ -1,0 +1,17 @@
+<svg width="70" height="70" viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="70" height="70" rx="35" fill="#F4A1C0"/>
+<path d="M48 54C48 55.1046 43.7467 56 38.5 56M29 54C29 54.9685 32.2698 55.7762 36.612 55.9605" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.6498 50C28.6498 51.1046 33.0531 52 38.4848 52C43.9165 52 48.3198 51.1046 48.3198 50" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47.4286 23.2496C45.1598 23.7127 41.9977 24 38.5 24C31.5964 24 26 22.8807 26 21.5C26 20.1193 31.5964 19 38.5 19C45.4036 19 51 20.1193 51 21.5C51 21.9713 50.3479 22.4122 49.2143 22.7884" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26 21.5L28.1923 45.1154M29 54L28.4489 47.939" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48 54L51 21.5" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 30.8426C30.68 28.8084 34.36 30.8425 38.04 32.8768C41.444 34.7585 47.7 34.4023 50 30.8427" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 31C48.6552 27.5394 40.1379 26.9625 37 29.8465" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="38.0503" y="44.5" width="5.26774" height="5.26774" rx="1" transform="rotate(-45 38.0503 44.5)" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32.3999" y="35.5" width="5.26774" height="5.26774" rx="1" transform="rotate(-45 32.3999 35.5)" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 21C34 16.5817 30.4183 13 26 13C21.5817 13 18 16.5817 18 21C18 25.4183 21.5817 29 26 29C26.2211 29 26.4401 28.991 26.6566 28.9734M33.5 23.7901C32.7172 25.8935 31.0749 27.5786 29 28.4185" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21 21H22.5" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23.5 25.3301L24.25 24.031" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27.75 17.9689L28.5 16.6698" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24.25 17.9689L23.5 16.6698" stroke="#000015" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
